@@ -13,6 +13,11 @@
   <version>0.0.1-SNAPSHOT</version>
   <packaging>pom</packaging>
   
+  <properties>
+    <!-- The main class to start by executing "java -jar" -->
+    <start-class>com.journal_app.backend_journal_app.BackendJournalAppApplication</start-class>
+</properties>
+
   <dependencies>
     <dependency>
       <groupId>org.springframework.boot</groupId>
@@ -22,7 +27,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-starter-webmvc</artifactId>
-      
+
     </dependency>
     <dependency>
       <groupId>org.springframework.boot</groupId>
@@ -90,7 +95,7 @@
       <plugin>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-maven-plugin</artifactId>
-        <version>4.0.3</version>
+        <version>4.2.1</version>
       </plugin>
     </plugins>
   </build>
